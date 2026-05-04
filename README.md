@@ -1,0 +1,2 @@
+# szpu-primarycare-qa
+本课题旨在进行一次RAG与LoRA的部署尝试，内容为设计并实现一套面向基层医疗场景的问答系统。系统以Qwen2.5 0.5B为推理底座，通过Ollama部署于Kylin Linux系统，采用RAG构建知识库，LoRA微调提升医疗专业性，Web端以Gradio框架构建交互界面，由MariaDB持久化存储对话历史。
