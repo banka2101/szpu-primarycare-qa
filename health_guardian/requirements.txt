@@ -1,0 +1,26 @@
+# Web界面框架
+gradio>=4.0.0
+
+# 环境变量读取
+python-dotenv
+
+# MySQL数据库驱动
+mysql-connector-python
+
+# HTTP请求（调用Ollama和Gemini API）
+requests
+
+# RAG相关：LangChain核心
+langchain
+
+# RAG相关：LangChain社区组件（HuggingFaceEmbeddings、Chroma等）
+langchain-community
+
+# RAG相关：文本切片工具
+langchain-text-splitters
+
+# RAG相关：ChromaDB向量数据库
+chromadb
+
+# RAG相关：HuggingFace嵌入模型加载
+sentence-transformers
